@@ -1,0 +1,63 @@
+{
+  "num_emails": 79429,
+  "elapsed_time_serial": 10.467138222999893,
+  "elapsed_time_2_processes": 9.860536844999842,
+  "elapsed_time_4_processes": 10.007796203999533,
+  "process_emails_output": "Processing emails from: /tmp/maildir\nCollecting email file paths...\nFound 79429 email files\nUsing first 1000 files for faster testing...\n\n=== PROCESSING 1000 EMAIL FILES ===\n\n=== SERIAL PROCESSING ===\nTime taken to parse 1000 email files using 1 processes: 0.11 seconds\n\n=== MULTIPROCESSING WITH 2 PROCESSES ===\nTime taken to parse 1000 email files using 2 processes: 0.14 seconds\n\n=== MULTIPROCESSING WITH 4 PROCESSES ===\nTime taken to parse 1000 email files using 4 processes: 0.14 seconds\n\n=== PERFORMANCE COMPARISON ===\nSerial processing (1 process): 0.11 seconds\nMultiprocessing (2 processes): 0.14 seconds\nMultiprocessing (4 processes): 0.14 seconds\nNo speedup with 2 processes\nNo speedup with 4 processes\n\nVerification - All results identical: True\nNumber of emails successfully processed: 1000\n",
+  "results_sorted_top_10": [
+    [
+      "jeff.dasovich@enron.com",
+      2624
+    ],
+    [
+      "d..steffes@enron.com",
+      2402
+    ],
+    [
+      "louise.kitchen@enron.com",
+      2248
+    ],
+    [
+      "chris.germany@enron.com",
+      2136
+    ],
+    [
+      "gerald.nemec@enron.com",
+      2115
+    ],
+    [
+      "no.address@enron.com",
+      2054
+    ],
+    [
+      "sara.shackleton@enron.com",
+      1989
+    ],
+    [
+      "kimberly.watson@enron.com",
+      1883
+    ],
+    [
+      "m..presto@enron.com",
+      1743
+    ],
+    [
+      "matthew.lenhart@enron.com",
+      1670
+    ]
+  ],
+  "top_5_senders": {
+    "no.address@enron.com": 2054,
+    "jeff.dasovich@enron.com": 1523,
+    "d..steffes@enron.com": 1454,
+    "chris.germany@enron.com": 1407,
+    "louise.kitchen@enron.com": 1248
+  },
+  "top_5_receivers": {
+    "gerald.nemec@enron.com": 1467,
+    ".williams@enron.com": 1312,
+    "sara.shackleton@enron.com": 1295,
+    "john.lavorato@enron.com": 1256,
+    "barry.tycholiz@enron.com": 1241
+  }
+}
